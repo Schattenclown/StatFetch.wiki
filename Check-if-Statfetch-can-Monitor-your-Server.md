@@ -1,5 +1,5 @@
 > [!TIP]
-> If you can add your Server with the IP and Port to the Steam Game Server Favorites, the StatFetch Bot will also be able to Fetch the Data from the Server. If you cannot add your Server to The Steam Game Server Favorites, then the Bot also will not be able to Monitor the Steam Game Server.
+> If you can add your Server with the IP and Port to the Steam Game Server Favorites, the StatFetch Bot will also be able to Fetch the Data from the Server.
 
 ### 1. Open Steam → View → Game Servers.
 
