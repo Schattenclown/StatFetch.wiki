@@ -1,12 +1,8 @@
-# 1. Open the Steam Game Server Window
-
-Open Steam -> View -> Game Servers
-
-Öffne Steam -> Ansicht -> Spiele Server
+# 1. Open Steam → View → Game Servers.
 
 <img src="https://app.0x360x39.de/StatFetch/Images/dings/10.png" width="200">
 
-# 2. Click on the Favorites tab
+# 2. Click on the Favorites tab.
 
 <img src="https://app.0x360x39.de/StatFetch/Images/dings/11.png" width="500">
 
