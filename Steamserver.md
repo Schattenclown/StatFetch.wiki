@@ -4,7 +4,7 @@ Open Steam -> View -> Game Servers
 
 Öffne Steam -> Ansicht -> Spiele Server
 
-<img src="https://app.0x360x39.de/StatFetch/Images/dings/10.png" width="250">
+<img src="https://app.0x360x39.de/StatFetch/Images/dings/10.png" width="200">
 
 # 2. Click on the Favorites tab
 
@@ -16,4 +16,4 @@ Open Steam -> View -> Game Servers
 
 # 4. Paste the game server's IP:Port.
 
-<img src="https://app.0x360x39.de/StatFetch/Images/dings/14.png" width="500">
+<img src="https://app.0x360x39.de/StatFetch/Images/dings/14.png" width="250">
