@@ -1,5 +1,5 @@
-# 1. Open Steam -> View -> Game Servers
-
+# 1. Open the Steamserver Windows
+Open Steam -> View -> Game Servers
 Öffne Steam -> Ansicht -> Spiele Server
 
 <img src="https://app.0x360x39.de/StatFetch/Images/dings/10.png" width="250">
